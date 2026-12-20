@@ -120,10 +120,11 @@
   {
     "name": "AI Fine-Tuning",
     "dateOpen": "2023-08-22",
-    "dateClose": "2027-01-06",
+    "dateClose": "2026-12-15",
     "type": "service",
-    "description": "Custom model training services for developers. Winding down as OpenAI shifts focus toward 'reasoning' models and RAG-based architectures, significantly impacting the strategy for AI startups. Recommended replacement: Anyscale or Together AI.",
-    "link": "https://startupfortune.com/openai-is-winding-down-fine-tuning-and-that-changes-the-startup-playbook/"
+    "description": "OpenAI shut down the self-serve fine-tuning API and Platform dashboard tab on December 15, 2026, ahead of the original January 6, 2027 cutoff. Existing fine-tuned models can still be used for inference until their base models shut down.",
+    "link": "https://developers.openai.com/api/docs/deprecations#update-to-openais-self-serve-fine-tuning",
+    "status": "killed"
   },
   {
     "name": "Sora (App & API)",
@@ -501,8 +502,8 @@
     "dateDeprecated": null,
     "type": "service",
     "category": "Features",
-    "status": "deprecated",
-    "description": "Custom GPTs created through ChatGPT's GPT Builder are scheduled to retire December 11, 2026, with February 11, 2027 applying to FedRAMP workspaces and qualifying Enterprise deferrals. OpenAI is directing creators to migrate GPT instructions and knowledge files to plugins. Custom actions do not transfer automatically, and existing GPT conversations remain accessible after retirement.",
+    "status": "killed",
+    "description": "Custom GPTs reached their standard retirement on December 11, 2026. FedRAMP workspaces and affected Enterprise workspaces with qualifying, approved deferrals have until February 28, 2027. OpenAI offers migration to plugins; custom actions do not transfer automatically. Existing GPT conversations remain accessible.",
     "link": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
   },
   {
@@ -994,5 +995,48 @@
     "status": "deprecated",
     "description": "OpenAI announced November 10, 2026 that the legacy Standard Voice mode will no longer be selectable in ChatGPT on December 11, 2026. Existing conversations remain available, with voice defaulting to GPT-Live.",
     "link": "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt"
+  },
+  {
+    "name": "GPT-5.6 Sol (ChatGPT and Codex)",
+    "dateOpen": "2026-07-09",
+    "dateClose": "2026-12-23",
+    "dateDeprecated": "2026-11-23",
+    "type": "model",
+    "category": "Products",
+    "status": "deprecated",
+    "description": "OpenAI targeted December 23, 2026 to remove GPT-5.6 Sol from Chat, ChatGPT Work, and Codex. Sol remains available through Daybreak Blue after the target date. This announcement did not set an API shutdown date.",
+    "link": "https://help.openai.com/en/articles/9624314-model-release-notes"
+  },
+  {
+    "name": "GPT-5.6 Terra (ChatGPT Work and Codex)",
+    "dateOpen": "2026-07-09",
+    "dateClose": "2026-12-23",
+    "dateDeprecated": "2026-11-23",
+    "type": "model",
+    "category": "Products",
+    "status": "deprecated",
+    "description": "OpenAI targeted December 23, 2026 to remove GPT-5.6 Terra from ChatGPT Work and Codex. Workspaces with UAE inference residency retain access for now, and GPT-5.6 Luna remains available in Work and Codex. This announcement did not set an API shutdown date.",
+    "link": "https://help.openai.com/en/articles/9624314-model-release-notes"
+  },
+  {
+    "name": "ChatGPT Group Chats (New Chats and Invites)",
+    "dateOpen": "2025-11-13",
+    "dateClose": "2026-07-09",
+    "type": "service",
+    "category": "Features",
+    "status": "killed",
+    "description": "ChatGPT stopped letting people create group chats, convert existing conversations into groups, or join through invite links on July 9, 2026. This was the start of the wind-down, not a blanket shutdown: existing history remains viewable, and messaging continues where it is still enabled.",
+    "link": "https://help.openai.com/en/articles/12703475-retiring-group-chats-in-chatgpt"
+  },
+  {
+    "name": "OpenAI o3 (ChatGPT)",
+    "dateOpen": "2025-04-16",
+    "dateClose": "2026-08-26",
+    "dateDeprecated": "2026-05-28",
+    "type": "model",
+    "category": "Products",
+    "status": "killed",
+    "description": "OpenAI retired o3 from the ChatGPT model picker on August 26, 2026 after a 90-day sunset period. This retirement was separate from the o3 API shutdown.",
+    "link": "https://help.openai.com/en/articles/9624314-model-release-notes"
   }
 ]
