@@ -26,8 +26,8 @@
     "type": "service",
     "category": "API & Dev",
     "status": "killed",
-    "description": "Dashboard and API for running model evals. Deprecated June 3, 2026; goes read-only October 31, 2026, and shuts down November 30, 2026.",
-    "link": "https://developers.openai.com/api/docs/deprecations#2026-06-03-evals-platform"
+    "description": "The Evals API and dashboard, Datasets, prompt optimizer, and eval-workflow graders shut down on November 30, 2026. OpenAI pointed users toward Promptfoo and, at the time, fine-tuning.",
+    "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
     "name": "ChatGPT Pulse",
@@ -56,8 +56,9 @@
     "type": "service",
     "category": "API & Dev",
     "status": "killed",
-    "description": "Programmatic access to the Sora 2 video models. Deprecated March 24, 2026; full shutdown scheduled for September 24, 2026.",
-    "link": "https://developers.openai.com/api/docs/deprecations#2026-03-24-sora-2-video-generation-models-and-videos-api"
+    "description": "The Videos API and Sora 2 and Sora 2 Pro model aliases and dated snapshots were shut down on September 24, 2026. OpenAI listed no one-to-one replacement.",
+    "link": "https://developers.openai.com/api/docs/deprecations",
+    "dateDeprecated": "2026-03-24"
   },
   {
     "name": "Operator",
@@ -114,8 +115,9 @@
     "dateOpen": "2025-10-06",
     "dateClose": "2026-11-30",
     "type": "service",
-    "description": "OpenAI's visual agent-building product for developers. Deprecated on June 3, 2026, with shutdown scheduled for November 30, 2026. ChatKit remains available. Recommended replacement: Agents SDK or ChatGPT Workspace Agents.",
-    "link": "https://developers.openai.com/api/docs/deprecations#2026-06-03-agent-builder"
+    "description": "OpenAI's visual developer tool for building agents shut down November 30, 2026. The listed replacements were Agents SDK and ChatGPT Workspace Agents.",
+    "link": "https://developers.openai.com/api/docs/deprecations",
+    "status": "killed"
   },
   {
     "name": "AI Fine-Tuning",
@@ -127,12 +129,13 @@
     "status": "killed"
   },
   {
-    "name": "Sora (App & API)",
+    "name": "Sora (Web & App)",
     "dateOpen": "2024-12-09",
     "dateClose": "2026-04-26",
     "type": "service",
-    "description": "A high-fidelity text-to-video platform. Abruptly shuttered following the collapse of a $1B Disney partnership and a strategic pivot to robotics/IPO prep. Recommended replacement: Google Veo or Kling.",
-    "link": "https://qz.com/openai-shut-down-sora-disney-deal"
+    "description": "The Sora video generation web experience and mobile app were discontinued on April 26, 2026. Sora's API had a separate shutdown date of September 24, 2026.",
+    "link": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+    "status": "killed"
   },
   {
     "name": "GPT-3.5 Turbo (ChatGPT)",
@@ -203,8 +206,9 @@
     "dateOpen": "2023-11-06",
     "dateClose": "2026-09-28",
     "type": "model",
-    "description": "The final decommission of the GPT-3.5 architecture, including 1106 and turbo-instruct. Recommended replacement: gpt-5.4-mini.",
-    "link": "https://developers.openai.com/api/docs/deprecations#2025-09-26-legacy-gpt-model-snapshots"
+    "description": "The gpt-3.5-turbo-instruct and gpt-3.5-turbo-1106 models stopped accepting API requests on September 28, 2026. The remaining GPT-3.5 Turbo aliases were retired separately on October 23, 2026.",
+    "link": "https://developers.openai.com/api/docs/deprecations",
+    "status": "killed"
   },
   {
     "name": "Assistants API",
@@ -294,7 +298,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "deprecated",
-    "description": "Previously reported deprecation of GPT-4o API (Remaining Snapshots); dates and scope require independent verification against official OpenAI documentation.",
+    "description": "The gpt-4o API alias and its August and November 2024 snapshots are scheduled for retirement on January 14, 2027. The listed replacement is gpt-6-luna.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -305,7 +309,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "deprecated",
-    "description": "Previously reported deprecation of GPT-4o mini API; dates and scope require independent verification against official OpenAI documentation.",
+    "description": "The gpt-4o-mini API alias and July 18, 2024 snapshot are scheduled for shutdown on January 14, 2027; OpenAI recommends gpt-6-luna.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -316,7 +320,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "deprecated",
-    "description": "Previously reported deprecation of GPT-4.1 API; dates and scope require independent verification against official OpenAI documentation.",
+    "description": "The gpt-4.1 API alias and April 14, 2025 snapshot are scheduled to shut down on January 14, 2027; OpenAI recommends gpt-6-luna.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -327,7 +331,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "deprecated",
-    "description": "Previously reported deprecation of GPT-4.1 mini API; dates and scope require independent verification against official OpenAI documentation.",
+    "description": "The gpt-4.1-mini API alias and April 14, 2025 snapshot are scheduled to shut down on January 14, 2027; OpenAI recommends gpt-6-luna.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -338,7 +342,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "deprecated",
-    "description": "Previously reported deprecation of GPT-5.3-Codex; dates and scope require independent verification against official OpenAI documentation.",
+    "description": "The gpt-5.3-codex API model is scheduled for shutdown on April 1, 2027; OpenAI recommends gpt-6.2-sol.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -349,7 +353,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "deprecated",
-    "description": "Previously reported deprecation of GPT-5.4-Nano; dates and scope require independent verification against official OpenAI documentation.",
+    "description": "The gpt-5.4-nano API alias and March 17, 2026 snapshot are scheduled for shutdown on April 1, 2027; OpenAI recommends gpt-6-luna.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -360,7 +364,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "deprecated",
-    "description": "Previously reported deprecation of GPT-5.1 API; dates and scope require independent verification against official OpenAI documentation.",
+    "description": "The gpt-5.1 API alias and November 13, 2025 snapshot are scheduled for shutdown on April 1, 2027; OpenAI recommends gpt-6.2-sol.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -371,7 +375,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "deprecated",
-    "description": "Previously reported deprecation of TTS-1 / TTS-1-HD; dates and scope require independent verification against official OpenAI documentation.",
+    "description": "The original tts-1 and tts-1-hd API speech synthesis models are scheduled for shutdown on January 6, 2027. OpenAI recommends gpt-realtime-2.1-mini.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -382,7 +386,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "deprecated",
-    "description": "Previously reported deprecation of GPT-4o mini TTS; dates and scope require independent verification against official OpenAI documentation.",
+    "description": "The gpt-4o-mini-tts alias and its March and December 2025 snapshots are scheduled to shut down January 6, 2027; the listed replacement is gpt-realtime-2.1-mini.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -393,7 +397,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "killed",
-    "description": "Previously reported deprecation of GPT-5.4-Cyber; dates and scope require independent verification against official OpenAI documentation.",
+    "description": "The gpt-5.4-cyber API model shut down October 1, 2026 after a September 11 notice. OpenAI recommends the most capable cyber model available to each developer.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -404,7 +408,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "deprecated",
-    "description": "Previously reported deprecation of Whisper-1 and GPT-4o Transcription Models; dates and scope require independent verification against official OpenAI documentation.",
+    "description": "Whisper-1, gpt-4o-transcribe, gpt-4o-mini-transcribe and gpt-4o-transcribe-diarize are scheduled to leave the API on February 26, 2027. The March 2025 mini-transcribe snapshot has an earlier January 20 shutdown.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -415,7 +419,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "deprecated",
-    "description": "Previously reported deprecation of GPT Realtime and Legacy Audio Models; dates and scope require independent verification against official OpenAI documentation.",
+    "description": "The original GPT Realtime and GPT Audio models, their mini variants and listed 2025 snapshots, GPT-4o and GPT-4o Mini audio and realtime models, and the March 2025 mini-transcribe snapshot are scheduled for shutdown on January 20, 2027.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -425,8 +429,8 @@
     "dateDeprecated": "2026-06-11",
     "type": "model",
     "category": "API & Dev",
-    "status": "deprecated",
-    "description": "Previously reported deprecation of GPT-5 and o3 API Models; dates and scope require independent verification against official OpenAI documentation.",
+    "status": "killed",
+    "description": "The GPT-5, GPT-5 Mini, GPT-5 Nano, GPT-5 Pro, o3 and o3-pro API models and listed snapshots shut down December 11, 2026. OpenAI lists GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna variants as replacements.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -436,8 +440,8 @@
     "dateDeprecated": "2026-06-03",
     "type": "service",
     "category": "API & Dev",
-    "status": "deprecated",
-    "description": "Previously reported deprecation of Reusable Prompts API; dates and scope require independent verification against official OpenAI documentation.",
+    "status": "killed",
+    "description": "OpenAI retired /v1/prompts and reusable prompt objects on November 30, 2026. Developers were directed to move reusable prompts into their own code.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -447,8 +451,8 @@
     "dateDeprecated": "2026-06-02",
     "type": "model",
     "category": "API & Dev",
-    "status": "deprecated",
-    "description": "Previously reported deprecation of GPT Image 1.5 / 1 mini / chatgpt-image-latest; dates and scope require independent verification against official OpenAI documentation.",
+    "status": "killed",
+    "description": "The gpt-image-1.5, gpt-image-1-mini and chatgpt-image-latest models were shut down in the API on December 1, 2026. OpenAI lists GPT Image 2.6 Sunburst and Flare as replacements.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -459,7 +463,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "killed",
-    "description": "Previously reported deprecation of GPT-3.5 Turbo (API); dates and scope require independent verification against official OpenAI documentation.",
+    "description": "The gpt-3.5-turbo alias, January 2024 snapshot and completions alias were shut down in the API on October 23, 2026. The legacy 1106 and instruct models retired earlier.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -470,7 +474,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "killed",
-    "description": "Previously reported deprecation of GPT-4 (API); dates and scope require independent verification against official OpenAI documentation.",
+    "description": "The gpt-4 alias, 0613 snapshot and their completions aliases were removed from standard API access on October 23, 2026.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -481,7 +485,7 @@
     "type": "model",
     "category": "API & Dev",
     "status": "killed",
-    "description": "Previously reported deprecation of GPT-4 Turbo (API); dates and scope require independent verification against official OpenAI documentation.",
+    "description": "The gpt-4-turbo alias, April 2024 snapshot and completions alias were shut down on October 23, 2026.",
     "link": "https://developers.openai.com/api/docs/deprecations"
   },
   {
@@ -1038,5 +1042,115 @@
     "status": "killed",
     "description": "OpenAI retired o3 from the ChatGPT model picker on August 26, 2026 after a 90-day sunset period. This retirement was separate from the o3 API shutdown.",
     "link": "https://help.openai.com/en/articles/9624314-model-release-notes"
+  },
+  {
+    "name": "DALL·E GPT (ChatGPT)",
+    "dateOpen": null,
+    "dateClose": "2026-08-30",
+    "dateDeprecated": "2026-07-31",
+    "type": "service",
+    "category": "Features",
+    "status": "killed",
+    "description": "OpenAI's official DALL·E custom GPT was retired from ChatGPT. Users were directed to ChatGPT Images; the notice did not retire image generation in user-created GPTs.",
+    "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+    "name": "o4-mini (API)",
+    "dateOpen": "2025-04-16",
+    "dateClose": "2026-10-23",
+    "dateDeprecated": "2026-04-22",
+    "type": "model",
+    "category": "API & Dev",
+    "status": "killed",
+    "description": "The o4-mini reasoning model and its April 16, 2025 snapshot were shut down in the API, along with the associated fine-tuned model. The ChatGPT retirement was separate; the documented API replacement was gpt-5.6-terra.",
+    "link": "https://developers.openai.com/api/docs/deprecations"
+  },
+  {
+    "name": "Voice with Custom GPTs",
+    "dateOpen": null,
+    "dateClose": "2026-12-11",
+    "dateDeprecated": null,
+    "type": "service",
+    "category": "Features",
+    "status": "killed",
+    "description": "Voice conversations with custom GPTs ended on December 11, 2026, including for workspaces permitted to continue using custom GPTs after the standard retirement date.",
+    "link": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+  },
+  {
+    "name": "Standalone Fine-Tuning Graders API",
+    "dateOpen": null,
+    "dateClose": "2026-12-15",
+    "dateDeprecated": null,
+    "type": "service",
+    "category": "API & Dev",
+    "status": "killed",
+    "description": "The standalone grader run and validation endpoints under /v1/fine_tuning/alpha/graders stopped accepting requests as part of the self-serve fine-tuning shutdown. This was distinct from the November retirement of the Evals platform.",
+    "link": "https://developers.openai.com/api/docs/deprecations#update-to-openais-self-serve-fine-tuning"
+  },
+  {
+    "name": "Legacy Read Aloud Model",
+    "dateOpen": "2024-03-04",
+    "dateClose": "2027-01-05",
+    "dateDeprecated": "2026-12-15",
+    "type": "service",
+    "category": "Features",
+    "status": "deprecated",
+    "description": "ChatGPT's original Read Aloud feature debuted in March 2024. On January 5, 2027 the legacy voice model is scheduled to be removed along with its model selector; users of that model will switch to the newer voices. Read Aloud itself will continue.",
+    "link": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  },
+  {
+    "name": "GPT-Realtime-2 (API)",
+    "dateOpen": "2026-05-07",
+    "dateClose": "2027-06-01",
+    "dateDeprecated": "2026-12-01",
+    "type": "model",
+    "category": "API & Dev",
+    "status": "deprecated",
+    "description": "OpenAI deprecated the gpt-realtime-2 voice model on December 1, 2026, with an API shutdown scheduled for June 1, 2027. The listed replacement is gpt-realtime-2.1.",
+    "link": "https://developers.openai.com/api/docs/deprecations"
+  },
+  {
+    "name": "GPT-Live-1 (API)",
+    "dateOpen": "2026-09-10",
+    "dateClose": "2027-06-01",
+    "dateDeprecated": "2026-12-01",
+    "type": "model",
+    "category": "API & Dev",
+    "status": "deprecated",
+    "description": "The gpt-live-1 full-duplex voice model is scheduled to leave the API on June 1, 2027, following a December 1, 2026 notice. The recommended replacement is gpt-live-1.1; the notice does not set a ChatGPT Voice shutdown date.",
+    "link": "https://developers.openai.com/api/docs/deprecations"
+  },
+  {
+    "name": "ChatGPT and Codex Intel Mac Support",
+    "dateOpen": null,
+    "dateClose": "2027-01-15",
+    "dateDeprecated": "2026-12-18",
+    "type": "service",
+    "category": "Features",
+    "status": "deprecated",
+    "description": "Official support for the ChatGPT desktop app, Codex CLI (including codex exec), and Codex IDE extension on Intel-based Macs ends January 15, 2027. Existing installations are not planned to be disabled; future fixes and compatibility are not guaranteed.",
+    "link": "https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex"
+  },
+  {
+    "name": "EU Data Residency Fast and Priority Processing (GPT-5.2 and GPT-5.4)",
+    "dateOpen": null,
+    "dateClose": "2027-01-11",
+    "dateDeprecated": "2026-11-18",
+    "type": "service",
+    "category": "API & Dev",
+    "status": "deprecated",
+    "description": "Fast and Priority processing tiers with EU data residency are scheduled to end for GPT-5.2, GPT-5.4, and GPT-5.4 mini. The same models remain available at the Standard tier; the notice does not retire the models themselves.",
+    "link": "https://developers.openai.com/api/docs/deprecations#feature-and-endpoint-deprecations"
+  },
+  {
+    "name": "Legacy Audio Translations API (/v1/audio/translations)",
+    "dateOpen": "2023-03-01",
+    "dateClose": "2027-02-26",
+    "dateDeprecated": "2026-08-26",
+    "type": "service",
+    "category": "API & Dev",
+    "status": "deprecated",
+    "description": "The original audio translation endpoint, introduced with the Whisper API, is scheduled for shutdown on February 26, 2027. OpenAI directs developers to the Realtime translations endpoint.",
+    "link": "https://developers.openai.com/api/docs/deprecations#feature-and-endpoint-deprecations"
   }
 ]
