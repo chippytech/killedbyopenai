@@ -8,6 +8,7 @@ export interface Product {
   description: string;
   dateClose: string | null;
   dateOpen: string | null;
+  status?: 'killed' | 'deprecated' | null;
   link: string;
   type: ProductType;
 }

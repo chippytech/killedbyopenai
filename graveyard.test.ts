@@ -16,8 +16,8 @@ slugify.extend({
 describe('graveyard.json', () => {
   test('All values are complete', () => {
     data.forEach((product: Product) => {
-      expect(product.dateClose).not.toBeNull();
-      expect(product.dateOpen).not.toBeNull();
+      expect(product.dateClose).not.toBeUndefined();
+      expect(product.dateOpen).not.toBeUndefined();
       expect(product.description).not.toBeNull();
       expect(product.link).not.toBeNull();
       expect(product.name).not.toBeNull();
@@ -40,34 +40,25 @@ describe('graveyard.json', () => {
   describe('Dates', () => {
     test('Formatted correctly (yyyy-mm-dd)', () => {
       data.forEach((product: Product) => {
-        // Check `dateClose` format
-        expect(product.dateClose.split("-")).toHaveLength(3);
-        expect(product.dateClose.split("-")[0]).toHaveLength(4);
-        expect(product.dateClose.split("-")[1]).toHaveLength(2);
-        expect(product.dateClose.split("-")[2]).toHaveLength(2);
-
-        // Check `dateOpen` format
-        expect(product.dateOpen.split("-")).toHaveLength(3);
-        expect(product.dateOpen.split("-")[0]).toHaveLength(4);
-        expect(product.dateOpen.split("-")[1]).toHaveLength(2);
-        expect(product.dateOpen.split("-")[2]).toHaveLength(2);
+        for (const date of [product.dateOpen, product.dateClose]) {
+          if (date !== null) expect(date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+        }
       });
     });
 
     test('Dates are valid', () => {
       data.forEach((product: Product) => {
-        const dateClose = moment(product.dateClose);
-        const dateOpen = moment(product.dateOpen);
-        expect(dateClose.isValid()).toBe(true);
-        expect(dateOpen.isValid()).toBe(true);
+        for (const date of [product.dateOpen, product.dateClose]) {
+          if (date !== null) expect(moment(date, 'YYYY-MM-DD', true).isValid()).toBe(true);
+        }
       });
     });
 
     test('`dateClose` is after `dateOpen`', () => {
       data.forEach((product: Product) => {
-        const dateClose = moment(product.dateClose);
-        const dateOpen = moment(product.dateOpen);
-        expect(dateClose.isAfter(dateOpen)).toBe(true);
+        if (product.dateClose && product.dateOpen) {
+          expect(moment(product.dateClose).isAfter(moment(product.dateOpen))).toBe(true);
+        }
       });
     });
   });

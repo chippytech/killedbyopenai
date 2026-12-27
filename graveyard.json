@@ -491,13 +491,13 @@
   {
     "name": "OpenAI Prism",
     "dateOpen": "2026-01-27",
-    "dateClose": "2027-01-01",
+    "dateClose": null,
     "dateDeprecated": null,
     "type": "service",
     "category": "Products",
-    "status": "deprecated",
-    "description": "Free AI-native scientific writing and collaboration workspace powered by GPT-5.2. Supported LaTeX editing, research projects, and collaboration. OpenAI announced its shutdown for January 1, 2027, directing users to export their projects and continue working in Codex. Prism project data will be deleted after shutdown, and some collaborative features will not migrate.",
-    "link": "https://openai.com/index/introducing-prism/"
+    "status": "killed",
+    "description": "OpenAI's AI-powered LaTeX writing and collaboration workspace is offline, ahead of its originally announced January 1, 2027 shutdown. The exact offline date is not confirmed. January 1 is the deadline to request project files; Prism data is due for deletion by February 1, 2027 unless retention is legally required. OpenAI directs users to the migration guide to request files and continue in Codex.",
+    "link": "https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide"
   },
   {
     "name": "Custom GPTs (GPT Builder and GPT Store)",
@@ -1007,8 +1007,8 @@
     "dateDeprecated": "2026-11-23",
     "type": "model",
     "category": "Products",
-    "status": "deprecated",
-    "description": "OpenAI targeted December 23, 2026 to remove GPT-5.6 Sol from Chat, ChatGPT Work, and Codex. Sol remains available through Daybreak Blue after the target date. This announcement did not set an API shutdown date.",
+    "status": "killed",
+    "description": "On December 23, 2026, OpenAI confirmed Sol's retirement from Chat and Work for eligible paid users. Codex had removed it from the model picker for most users on December 2, and began switching affected threads to GPT-6.2 Sol on the next message for eligible ChatGPT sign-ins with an available replacement. Daybreak Blue retains existing access. API availability was unaffected.",
     "link": "https://help.openai.com/en/articles/9624314-model-release-notes"
   },
   {
@@ -1018,8 +1018,8 @@
     "dateDeprecated": "2026-11-23",
     "type": "model",
     "category": "Products",
-    "status": "deprecated",
-    "description": "OpenAI targeted December 23, 2026 to remove GPT-5.6 Terra from ChatGPT Work and Codex. Workspaces with UAE inference residency retain access for now, and GPT-5.6 Luna remains available in Work and Codex. This announcement did not set an API shutdown date.",
+    "status": "killed",
+    "description": "On December 23, 2026, OpenAI confirmed Terra's retirement from Work for eligible paid users. Codex had removed it from the model picker for most users on December 2, and began switching affected threads to GPT-6.1 Terra on the next message for eligible ChatGPT sign-ins with an available replacement. Daybreak Blue and UAE inference-residency workspaces retain access; Luna remains available in Work and Codex. API availability was unaffected.",
     "link": "https://help.openai.com/en/articles/9624314-model-release-notes"
   },
   {

@@ -14,30 +14,39 @@ export const toDate = (value: string | null | undefined): Date => {
 
 const validDate = (date: Date) => !Number.isNaN(date.getTime());
 
-export const isScheduled = (item: ProductWithSlug, now: Date = today) => !item.dateClose || toDate(item.dateClose).getTime() > now.getTime();
+// Date-only archive values should retain the same calendar day in every time zone.
+const toCalendarDate = (value: string | null | undefined) => {
+  const date = toDate(value);
+  return validDate(date) ? new Date(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()) : date;
+};
+
+export const isScheduled = (item: ProductWithSlug, now: Date = today) => item.dateClose ? toDate(item.dateClose).getTime() > now.getTime() : item.status !== 'killed';
 
 export const getStatus = (item: ProductWithSlug, now?: Date) => isScheduled(item, now) ? 'scheduled' : 'retired';
 
 export const formatDate = (value: string | null | undefined) => {
-  const date = toDate(value);
+  const date = toCalendarDate(value);
   return validDate(date) ? format(date, 'MMMM d, yyyy') : 'Unknown';
 };
 
+export const formatRetirementDate = (item: ProductWithSlug) =>
+  !item.dateClose && !isScheduled(item) ? 'Exact date not confirmed' : formatDate(item.dateClose);
+
 export const formatMonthYear = (value: string | null | undefined) => {
-  const date = toDate(value);
+  const date = toCalendarDate(value);
   return validDate(date) ? format(date, 'MMMM yyyy') : 'Unknown';
 };
 
 export const lifespanMonths = (item: Pick<ProductWithSlug, 'dateOpen' | 'dateClose'>): number => {
-  const start = toDate(item.dateOpen);
-  const end = toDate(item.dateClose);
+  const start = toCalendarDate(item.dateOpen);
+  const end = toCalendarDate(item.dateClose);
   if (!validDate(start) || !validDate(end)) return NaN;
   return Math.max(0, differenceInCalendarMonths(end, start));
 };
 
 export const formatLifespan = (item: Pick<ProductWithSlug, 'dateOpen' | 'dateClose'>) => {
-  const start = toDate(item.dateOpen);
-  const end = toDate(item.dateClose);
+  const start = toCalendarDate(item.dateOpen);
+  const end = toCalendarDate(item.dateClose);
   if (!validDate(start) || !validDate(end)) return 'Unknown';
   const duration = intervalToDuration({ start, end });
   const parts: string[] = [];
